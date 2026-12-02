@@ -1,0 +1,270 @@
+{
+  "tolerance": {
+    "arm_radius_mm": 15.0,
+    "horn_radius_mm": 12.0,
+    "worst_case_mm": 0.07213274122871835,
+    "rss_mm": 0.03329646650426617,
+    "worst_case_deg": 0.275526775807658,
+    "rss_deg": 0.12718313355954436,
+    "deadband_limit_deg": 0.3,
+    "deadband_wc_margin_deg": 0.02447322419234199,
+    "deadband_pass": true,
+    "gimbal_inertia_kgm2": 0.00050625,
+    "required_servo_torque_Nm": 0.2095404128,
+    "servo_stall_torque_Nm": 0.88,
+    "torque_safety_factor": 4.199667206153371,
+    "torque_pass": true,
+    "linkage_mode_hz": 58.11516831325473,
+    "servo_bw_hz": 25.0,
+    "control_crossover_hz": 2.5,
+    "servo_to_control_ratio": 10.0,
+    "link_to_servo_ratio": 2.324606732530189,
+    "bending_hz": 70.0,
+    "bending_to_servo_ratio": 2.8,
+    "frequency_pass": true,
+    "neutral_ratio_deg_per_deg": 0.799999073958754,
+    "servo_angle_for_15deg_gimbal": 18.9480426309003,
+    "max_nonlinearity_deg": 0.15389161285529163
+  },
+  "margins": {
+    "LQR": {
+      "crossover_hz": 3.054584966141927,
+      "phase_margin_deg_with_delay": 44.64872382206613,
+      "phase_margin_deg_no_delay": 61.1434826392325,
+      "phase_margin_loss_from_delay_deg": 16.49475881716637,
+      "gain_margin_db_with_delay": 8.994583553866267,
+      "gain_margin_db_no_delay": 16.644252873545117,
+      "K_integral": 0.6544984694978757,
+      "K_tilt": 0.6469320583035286,
+      "K_rate": 0.12874062806451472,
+      "closed_loop_poles": [
+        [
+          -1.3462506742683438,
+          0.0
+        ],
+        [
+          -6.58601088866896,
+          0.0
+        ],
+        [
+          -10.66113056377519,
+          0.0
+        ]
+      ]
+    },
+    "PID": {
+      "crossover_hz": 2.862292443258088,
+      "phase_margin_deg_with_delay": 40.728723924433496,
+      "phase_margin_deg_no_delay": 56.1851031180272,
+      "phase_margin_loss_from_delay_deg": 15.456379193593705,
+      "gain_margin_db_with_delay": 9.99380292923708,
+      "gain_margin_db_no_delay": 17.850650869161417,
+      "gains": {
+        "kp_att": 4.0,
+        "kp_rate": 0.12,
+        "ki_rate": 0.4,
+        "kd_rate": 0.0003
+      }
+    },
+    "delay_sweep": [
+      {
+        "delay_ms": 0,
+        "LQR_pm_deg": 61.1434826392325,
+        "PID_pm_deg": 56.1851031180272
+      },
+      {
+        "delay_ms": 5,
+        "LQR_pm_deg": 55.645229700177055,
+        "PID_pm_deg": 51.032976720162594
+      },
+      {
+        "delay_ms": 10,
+        "LQR_pm_deg": 50.14697676112158,
+        "PID_pm_deg": 45.880850322298045
+      },
+      {
+        "delay_ms": 15,
+        "LQR_pm_deg": 44.64872382206613,
+        "PID_pm_deg": 40.728723924433496
+      },
+      {
+        "delay_ms": 20,
+        "LQR_pm_deg": 39.150470883010655,
+        "PID_pm_deg": 35.57659752656892
+      },
+      {
+        "delay_ms": 30,
+        "LQR_pm_deg": 28.153965004899703,
+        "PID_pm_deg": 25.27234473083982
+      },
+      {
+        "delay_ms": 40,
+        "LQR_pm_deg": 17.15745912678878,
+        "PID_pm_deg": 14.968091935110692
+      }
+    ],
+    "plant_gain_B": 144.42520909090908
+  },
+  "step_response": {
+    "PID": {
+      "rise_time_s": 0.5074999999999892,
+      "overshoot_pct": 0.32504414330494225,
+      "settling_time_s": 0.6024999999999663,
+      "yaw_peak_deviation_deg": 3.307147382564655,
+      "yaw_recovery_time_s": 0.7499999999999631,
+      "peak_gimbal_deg": 4.1578768107046145,
+      "peak_gimbal_cmd_deg": 4.017583486476494,
+      "gimbal_saturated_fraction": 0.0,
+      "gimbal_limit_deg": 14.999999999999998,
+      "step_deg": 8.0,
+      "yaw_disturbance_torque_Nm": 0.15
+    },
+    "LQR": {
+      "rise_time_s": 0.3324999999999929,
+      "overshoot_pct": 0.0,
+      "settling_time_s": 0.4149999999999703,
+      "yaw_peak_deviation_deg": 3.7788697939530733,
+      "yaw_recovery_time_s": 1.7049999999999428,
+      "peak_gimbal_deg": 5.366520880743022,
+      "peak_gimbal_cmd_deg": 5.203530483682484,
+      "gimbal_saturated_fraction": 0.0,
+      "gimbal_limit_deg": 14.999999999999998,
+      "step_deg": 8.0,
+      "yaw_disturbance_torque_Nm": 0.15
+    }
+  },
+  "ekf": {
+    "dropout_start_s": 3.6,
+    "dropout_length_s": 0.2,
+    "coverage_3sigma_pct_x": 100.0,
+    "rms_err_deg_x": 0.15119214425893407,
+    "coverage_3sigma_pct_y": 100.0,
+    "rms_err_deg_y": 0.13352153307433115,
+    "sigma_pre_dropout_deg": 0.19344325390133726,
+    "sigma_peak_dropout_deg": 0.4271403648942433,
+    "peak_err_during_dropout_deg": 0.24053435744301455,
+    "sigma_recovery_time_s": 0.6199999999999908,
+    "final_sigma_deg": 0.21119968549364995
+  },
+  "structural_mode": {
+    "LQR": {
+      "bending_hz": 70.0,
+      "loop_gain_at_mode_db": -49.028757935995266,
+      "gyro_psd_peak_over_floor_db": 42.094209194129284,
+      "cmd_psd_peak_over_floor_db": 43.390662221461056,
+      "cmd_rms_deg": 0.11554152834599292
+    },
+    "PID": {
+      "bending_hz": 70.0,
+      "loop_gain_at_mode_db": -46.199681393992606,
+      "gyro_psd_peak_over_floor_db": 42.13368620265098,
+      "cmd_psd_peak_over_floor_db": 43.304068206160906,
+      "cmd_rms_deg": 0.1533238672184135
+    }
+  },
+  "monte_carlo": {
+    "LQR": {
+      "n_runs": 100,
+      "pass_rate_pct": 98.0,
+      "stable_rate_pct": 100.0,
+      "pass_rate_wilson95_low_pct": 92.99868370580063,
+      "rise_time_s": {
+        "mean": 0.3483999999999925,
+        "std": 0.10620075804861531,
+        "p95": 0.47249999999998976,
+        "n_finite": 100
+      },
+      "overshoot_pct": {
+        "mean": 0.20998785411617527,
+        "std": 0.5639811440765277,
+        "p95": 1.4291171680456198,
+        "n_finite": 100
+      },
+      "settling_time_s": {
+        "mean": 0.4320999999999699,
+        "std": 0.13622189266194787,
+        "p95": 0.6418749999999652,
+        "n_finite": 100
+      },
+      "rms_pointing_deg": {
+        "mean": 0.3892851485070472,
+        "std": 0.11607206634381247,
+        "p95": 0.5715488199933154,
+        "n_finite": 100
+      },
+      "peak_pointing_deg": {
+        "mean": 0.9058884898700509,
+        "std": 0.42681454205585956,
+        "p95": 1.7085086369659588,
+        "n_finite": 100
+      },
+      "peak_gimbal_deg": {
+        "mean": 5.407755457144377,
+        "std": 0.9819827905652849,
+        "p95": 6.814164164350506,
+        "n_finite": 100
+      },
+      "pointing_95pct_radius_deg": 1.7085086369659588,
+      "any_gimbal_saturation_runs": 0
+    },
+    "PID": {
+      "n_runs": 100,
+      "pass_rate_pct": 100.0,
+      "stable_rate_pct": 100.0,
+      "pass_rate_wilson95_low_pct": 96.3005192523998,
+      "rise_time_s": {
+        "mean": 0.4645499999999902,
+        "std": 0.08685613031753746,
+        "p95": 0.6228749999999867,
+        "n_finite": 100
+      },
+      "overshoot_pct": {
+        "mean": 0.6513477785432245,
+        "std": 1.049653601532022,
+        "p95": 2.9983773181521385,
+        "n_finite": 100
+      },
+      "settling_time_s": {
+        "mean": 0.5483749999999674,
+        "std": 0.09115308953800128,
+        "p95": 0.7176249999999639,
+        "n_finite": 100
+      },
+      "rms_pointing_deg": {
+        "mean": 0.3220007865033654,
+        "std": 0.09140951628962218,
+        "p95": 0.4772603435164134,
+        "n_finite": 100
+      },
+      "peak_pointing_deg": {
+        "mean": 0.7233608957094488,
+        "std": 0.2881262918936217,
+        "p95": 1.295494115641962,
+        "n_finite": 100
+      },
+      "peak_gimbal_deg": {
+        "mean": 4.314807983099517,
+        "std": 0.9111165781573207,
+        "p95": 5.684858422306069,
+        "n_finite": 100
+      },
+      "pointing_95pct_radius_deg": 1.295494115641962,
+      "any_gimbal_saturation_runs": 0
+    },
+    "requirements": {
+      "rms_pointing_deg": 1.0,
+      "peak_pointing_deg": 2.5,
+      "settling_time_s": 1.0,
+      "overshoot_pct": 25.0,
+      "pass_rate_pct": 95.0,
+      "divergence_deg": 20.0
+    },
+    "config": {
+      "n_runs": 100,
+      "step_deg": 8.0,
+      "hold_window_start_s": 3.0,
+      "step_window_end_s": 3.2,
+      "duration_s": 7.0
+    }
+  }
+}
